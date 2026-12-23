@@ -182,6 +182,24 @@ form input,form textarea,.rf select,.bar input,.bar select{font-size:16px}
 @media(max-width:760px){.bar input,.bar select{width:100%;min-width:0}.logo{min-width:0}header .ib{padding:4px 5px}.cb h3,.cb p,#pbody p,.tot span:first-child,.ci>div{overflow-wrap:anywhere}}
 @media(max-width:360px){.logo{font-size:1.1rem}.logo svg{width:28px;height:28px}.card .row .btn{font-size:.8rem;padding:11px 4px}}
 @media(orientation:landscape) and (max-height:500px){#pov .det{grid-template-columns:1fr 1fr}#pov .det .ph{width:min(100%,72vh);justify-self:center}.hero{min-height:0}}
+/* ingredients, why, about: visual refresh */
+#ingredients .ing div{width:132px;line-height:1.35}
+#ingredients .ing span{width:112px;height:112px;margin-bottom:12px;clip-path:circle(50%);box-shadow:0 8px 20px #0005;transition:transform .3s,box-shadow .3s}
+#ingredients .ing img{border-radius:50%;transition:transform .35s}
+#ingredients .ing img.art{transform-origin:50% 0;transform:scale(1.6)}
+#ingredients .ing div:hover span{transform:translateY(-4px)}
+#ingredients .ing div:hover img{transform:scale(1.08)}
+#ingredients .ing div:hover img.art{transform:scale(1.72)}
+#why .why{gap:22px}
+#why .why div{background:var(--card);color:var(--ink);border:0;border-bottom:4px solid #e6b23c;padding:30px 24px;box-shadow:0 10px 26px #0005}
+#why .why svg{width:56px;height:56px;padding:13px;border-radius:50%;background:var(--g2);color:var(--yel);margin-bottom:14px}
+#why .why h3{font-size:1.25rem;color:var(--g2);margin-bottom:8px}
+#why .why p{line-height:1.65;max-width:26ch;margin:auto}
+#about .about{margin-top:24px;gap:36px;padding:36px;background:#ffffff0d;border:1px solid #f3e6a640;border-radius:var(--r)}
+#about .about>div{flex-basis:360px;max-width:60ch;line-height:1.85}
+#about h3{font-size:1.4rem;line-height:1.35;color:var(--yel);margin-bottom:14px}
+@media(max-width:760px){#ingredients .ing{gap:18px 14px}#about .about{padding:26px 20px;gap:20px;text-align:center}}
+@media(prefers-reduced-motion:reduce){#ingredients .ing span,#ingredients .ing img{transition:none}}
 </style></head><body>
 <header><a class="logo" href="#home"><svg width="38" height="38" viewBox="0 0 64 64"><path d="M32 4C14 14 10 36 32 60 54 36 50 14 32 4Z" fill="#7dbb3a"/><path d="M32 12v44M32 30l-10-8M32 40l10-8" stroke="#0b2e13" stroke-width="3" fill="none"/></svg>Guru Amutham</a>
 <nav id="nav"><a href="#home">Home</a><a href="#categories">Categories</a><a href="#all">All Soaps</a><a href="#about">About Us</a><a href="#contact">Contact</a></nav>
@@ -199,8 +217,8 @@ form input,form textarea,.rf select,.bar input,.bar select{font-size:16px}
 <section id="categories"><h2>Our Herbal Collections</h2><p class="sub">Choose a collection</p><div class="bar" id="cats"></div></section>
 <section id="all"><h2>All Soaps</h2><div class="bar"><input id="q" placeholder="Search soaps…"><select id="cf"></select></div><div class="grid" id="grid"><div class="skel"></div><div class="skel"></div><div class="skel"></div></div><p class="empty" id="none" hidden>No soaps found.</p></section>
 <section id="ingredients"><h2>Natural Ingredients</h2><p class="sub">What goes into our soaps</p><div class="ing" id="inglist"></div></section>
-<section id="why"><h2>Why Choose Guru Amutham?</h2><p class="sub">&nbsp;</p><div class="why"><div><h3>Handmade</h3><p>Every soap is made by hand.</p></div><div><h3>Herbal</h3><p>Made with herbal ingredients.</p></div><div><h3>Easy Ordering</h3><p>Order on WhatsApp.</p></div></div></section>
-<section id="about"><h2>About Guru Amutham</h2><div class="about"><svg width="130" height="130" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C14 14 10 36 32 60 54 36 50 14 32 4Z" fill="#7dbb3a"/><path d="M32 12v44M32 30l-10-8M32 40l10-8" stroke="#0b2e13" stroke-width="2" fill="none"/></svg><div><p id="abt"></p><p id="abl" style="margin-top:10px;color:var(--yel);font-weight:600"></p></div></div></section>
+<section id="why"><h2>Why Choose Guru Amutham?</h2><p class="sub">&nbsp;</p><div class="why"><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.600-7 10-7 10z"/></svg><h3>Handcrafted with Care</h3><p>Every soap is thoughtfully handmade with care.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 19C4 10 10 4 20 4c0 10-6 16-15 15zM5 19l9-9"/></svg><h3>Nature-Inspired</h3><p>Herbal soaps inspired by the goodness of nature.</p></div><div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.700zM8.500 10h7M8.500 13.500h4"/></svg><h3>Easy &amp; Convenient</h3><p>Browse your favourites and order easily through WhatsApp.</p></div></div></section>
+<section id="about"><h2>About Guru Amutham</h2><div class="about"><svg width="130" height="130" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 4C14 14 10 36 32 60 54 36 50 14 32 4Z" fill="#7dbb3a"/><path d="M32 12v44M32 30l-10-8M32 40l10-8" stroke="#0b2e13" stroke-width="2" fill="none"/></svg><div><h3>A Little Goodness of Nature in Every Soap</h3><p id="abt"></p><p id="abl" style="margin-top:10px;color:var(--yel);font-weight:600"></p></div></div></section>
 <section id="reviews"><h2>Customer Reviews</h2><div class="empty" id="revs">Reviews from our customers will appear here.</div></section>
 <section id="contact"><h2>Contact Us</h2><p class="sub">We are happy to help</p><div id="ct"></div></section>
 <footer><b>GURU AMUTHAM</b> – Pure Herbal Handmade Soaps<div class="fl" id="ftc"></div>© GURU AMUTHAM</footer>
@@ -305,12 +323,12 @@ if(P[0])$('#heroimg').src=P[0].image;
 showContact();
 render();drawer(false);showIngs();if(SITE.whatsapp){const w=$('#wa');w.href='https://wa.me/'+SITE.whatsapp;w.classList.add('on')}const h=location.hash.slice(1);if(P.some(p=>p.id===h))view(h);if(onCats())scrollTo(0,0)}).catch(()=>{$('#grid').innerHTML='<p class="empty">Could not load our soaps right now. Please refresh the page.</p>'});
 
-const DEFAULT_ABOUT='GURU AMUTHAM offers handmade herbal soaps. Every soap is made by hand, and we share each soap’s details, ingredients and price openly on this website. Order easily on WhatsApp, and contact us any time if you need help.';
+const DEFAULT_ABOUT='Guru Amutham brings you handmade herbal soaps inspired by nature. Discover our Rose, Kuppaimeni, Mysore Sandalwood, Aloe Vera and Neem soaps, each with its own unique ingredients and character. Explore our collection, find your favourite, and enjoy a simple and convenient WhatsApp ordering experience.';
 function showContact(){const wa=SITE.whatsapp,ph=SITE.phone,em=SITE.email,ad=SITE.address,tel=String(ph||'').replace(/[^\d+]/g,'');
 $('#ct').innerHTML=`<div class="cgrid">${ph?`<a class="cc" href="tel:${esc(tel)}"><b>📞 Call us</b><span>${esc(ph)}</span></a>`:''}${wa?`<a class="cc" target="_blank" rel="noopener" href="https://wa.me/${esc(wa)}?text=${encodeURIComponent('Hello GURU AMUTHAM, I would like to know about your soaps.')}"><b>💬 WhatsApp</b><span>Chat with us</span></a>`:''}${em?`<a class="cc" href="mailto:${esc(em)}"><b>✉️ Email</b><span>${esc(em)}</span></a>`:''}${ad?`<div class="cc"><b>📍 Location</b><span>${esc(ad)}</span></div>`:''}</div><p class="sub" style="margin-top:22px">Customer support: call, WhatsApp or email us for help with our soaps, your order or delivery.</p>`;
 $('#ftc').innerHTML=[ad&&`<span>📍 ${esc(ad)}</span>`,ph&&`<a href="tel:${esc(tel)}">📞 ${esc(ph)}</a>`,wa&&`<a target="_blank" rel="noopener" href="https://wa.me/${esc(wa)}">💬 WhatsApp</a>`,em&&`<a href="mailto:${esc(em)}">✉️ ${esc(em)}</a>`].filter(Boolean).join('');
 $('#abt').textContent=SITE.about||DEFAULT_ABOUT;$('#abl').textContent=ad?'📍 '+ad:''}
-function showIngs(){const keys=[...new Set(P.map(p=>p.ingredient))];$('#inglist').innerHTML=keys.map(k=>`<div><span class="${(ING[k]||{}).image?'':'none'}">${(ING[k]||{}).image?`<img src="${esc(ING[k].image)}" alt="" loading="lazy">`:''}</span>${esc((ING[k]||{}).name||k)}</div>`).join('');if(!keys.length)$('#ingredients').hidden=true}
+function showIngs(){const keys=[...new Set(P.map(p=>p.ingredient))];const src=k=>(ING[k]||{}).image||(SCENES.includes(k)?'images/bg/'+k+'.svg':'');$('#inglist').innerHTML=keys.map(k=>`<div><span class="${src(k)?'':'none'}">${src(k)?`<img class="${(ING[k]||{}).image?'':'art'}" src="${esc(src(k))}" alt="${esc((ING[k]||{}).name||k)}" loading="lazy">`:''}</span>${esc((ING[k]||{}).name||k)}</div>`).join('');if(!keys.length)$('#ingredients').hidden=true}
 function showRevs(r){if(!r.length)return;const e=$('#revs');e.className='grid';e.style.maxWidth='1200px';e.innerHTML=r.map(v=>`<div class="rvc"><div class="stars">${stars(v.rating)}</div>${v.comment?`<p>${esc(v.comment)}</p>`:''}<small>${esc(v.name)} · ${esc(v.product)}</small></div>`).join('')}
 function openOrders(){const h=L('myorders',[]);$('#obody').innerHTML=`<h2 style="color:var(--g2)">My Orders</h2><p style="margin:6px 0">Track an order with your order number and mobile number.</p><form id="tf"><label>Order Number<input name="orderId" required maxlength="20"></label><label>Mobile Number<input name="mobile" required pattern="[0-9]{10}" inputmode="numeric"></label><button class="btn dark" style="margin-top:12px">Track Order</button></form><div id="tres"></div>${h.length?`<h3 style="margin:16px 0 4px;color:var(--g2)">Recent orders on this device</h3>${h.map(o=>`<div class="tot"><span>${esc(o.id)} · ${money(o.total)}</span><button class="btn out sm" data-trk="${esc(o.id)}|${esc(o.mobile)}">Track</button></div>`).join('')}`:''}`;
 $('#tf').onsubmit=e=>{e.preventDefault();const f=Object.fromEntries(new FormData(e.target));track(f.orderId,f.mobile)};$('#oov').classList.add('show')}
