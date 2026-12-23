@@ -1,0 +1,92 @@
+{
+ "site": {
+  "whatsapp": "918825973889",
+  "deliveryCharge": 0,
+  "currency": "₹",
+  "phone": "8825973889",
+  "email": "revprincess2423@gmail.com",
+  "address": "Tirunelveli, Tamil Nadu"
+ },
+ "products": [
+  {
+   "id": "rose",
+   "name": "Rose Soap",
+   "category": "Rose Soap",
+   "ingredient": "rose",
+   "image": "images/soaps/rose.png",
+   "bgImage": "",
+   "description": "Handmade coconut oil soap with rose.",
+   "ingredients": "",
+   "usage": "",
+   "weight": "",
+   "price": 70,
+   "stock": null,
+   "bestSeller": true,
+   "benefits": ""
+  },
+  {
+   "id": "kuppaimeni",
+   "name": "Kuppaimeni Soap",
+   "category": "Kuppaimeni Soap",
+   "ingredient": "kuppaimeni",
+   "image": "images/soaps/kuppaimeni.png",
+   "bgImage": "",
+   "description": "Handmade coconut oil soap with kuppaimeni.",
+   "ingredients": "",
+   "usage": "",
+   "weight": "",
+   "price": 70,
+   "stock": null,
+   "bestSeller": true,
+   "benefits": ""
+  },
+  {
+   "id": "mysore-sandal",
+   "name": "Mysore Sandal Soap",
+   "category": "Mysore Sandal Soap",
+   "ingredient": "sandal",
+   "image": "images/soaps/mysore-sandal.png",
+   "bgImage": "",
+   "description": "Handmade coconut oil soap with sandalwood.",
+   "ingredients": "",
+   "usage": "",
+   "weight": "",
+   "price": 70,
+   "stock": null,
+   "bestSeller": true,
+   "benefits": ""
+  },
+  {
+   "id": "aloe-vera",
+   "name": "Aloe Vera Soap",
+   "category": "Aloe Vera Soap",
+   "ingredient": "aloe",
+   "image": "images/soaps/aloe-vera.png",
+   "bgImage": "",
+   "description": "Handmade coconut oil soap with aloe vera.",
+   "ingredients": "",
+   "usage": "",
+   "weight": "",
+   "price": 70,
+   "stock": null,
+   "bestSeller": true,
+   "benefits": ""
+  },
+  {
+   "id": "neem",
+   "name": "Neem Soap",
+   "category": "Neem Soap",
+   "ingredient": "neem",
+   "image": "images/soaps/neem.png",
+   "bgImage": "",
+   "description": "Handmade coconut oil soap with neem.",
+   "ingredients": "",
+   "usage": "",
+   "weight": "",
+   "price": 70,
+   "stock": null,
+   "bestSeller": true,
+   "benefits": ""
+  }
+ ]
+}
