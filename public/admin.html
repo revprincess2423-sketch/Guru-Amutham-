@@ -1,4 +1,4 @@
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Admin – GURU AMUTHAM</title>
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Admin – GURU</title>
 <style>
 *{box-sizing:border-box}body{font-family:system-ui,sans-serif;background:#eef3e6;color:#16391c;margin:0}
 header{background:#0b2e13;color:#f6efd2;padding:12px 4vw;display:flex;gap:10px;align-items:center;flex-wrap:wrap}header b{margin-right:auto;font-size:1.2rem}
@@ -11,7 +11,7 @@ input,select,textarea{width:100%;padding:9px;border:1px solid #9bb08e;border-rad
 #login{max-width:360px;margin:12vh auto}[hidden]{display:none!important}
 </style></head><body>
 <div id="login" class="card"><h2>Admin Login</h2><div id="lm"></div><form id="lf"><label>Email<input type="email" name="email" required autocomplete="username"></label><label>Password<input type="password" name="password" required autocomplete="current-password"></label><div class="row"><button>Login</button></div></form></div>
-<div id="app" hidden><header><b>GURU AMUTHAM – Admin</b><button class="tab on" data-tab="products">Products</button><button class="tab" data-tab="orders">Orders</button><button class="tab" data-tab="ingredients">Ingredients</button><button class="tab" data-tab="reviews">Reviews</button><button class="tab" data-tab="sales">Sales</button><button class="tab" data-tab="settings">Contact &amp; Delivery</button><a class="b alt" href="/" target="_blank" style="text-decoration:none">View Shop</a><button class="alt" id="out">Logout</button></header>
+<div id="app" hidden><header><b>GURU – Admin</b><button class="tab on" data-tab="products">Products</button><button class="tab" data-tab="orders">Orders</button><button class="tab" data-tab="ingredients">Ingredients</button><button class="tab" data-tab="reviews">Reviews</button><button class="tab" data-tab="sales">Sales</button><button class="tab" data-tab="settings">Contact &amp; Delivery</button><a class="b alt" href="/" target="_blank" style="text-decoration:none">View Shop</a><button class="alt" id="out">Logout</button></header>
 <main><div id="msg"></div>
 <section id="t-products"><div class="card" id="pf-card" hidden><h2 id="pf-h">Add Soap</h2><form id="pf"><div class="g">
 <label>Name<input name="name" required maxlength="100"></label><label>Category<input name="category" maxlength="100" placeholder="defaults to name"></label>
@@ -26,7 +26,7 @@ input,select,textarea{width:100%;padding:9px;border:1px solid #9bb08e;border-rad
 <section id="t-reviews" hidden><div id="rlist"></div></section>
 <section id="t-orders" hidden><div id="olist"></div></section>
 <section id="t-sales" hidden><div class="card" id="sales"></div></section>
-<section id="t-settings" hidden><div class="card"><h2>Business Contact &amp; Delivery</h2><form id="sf"><div class="g"><label>WhatsApp number (digits with country code, e.g. 91XXXXXXXXXX)<input name="whatsapp"></label><label>Phone<input name="phone"></label><label>Email<input name="email" type="email"></label><label>Delivery charge (₹)<input name="deliveryCharge" type="number" min="0" step="0.01"></label></div><label>Address<textarea name="address" rows="2"></textarea></label><label>About Guru Amutham<textarea name="about" rows="4" maxlength="1000"></textarea></label><div class="row"><button>Save</button></div></form></div></section>
+<section id="t-settings" hidden><div class="card"><h2>Business Contact &amp; Delivery</h2><form id="sf"><div class="g"><label>WhatsApp number (digits with country code, e.g. 91XXXXXXXXXX)<input name="whatsapp"></label><label>Phone<input name="phone"></label><label>Email<input name="email" type="email"></label><label>Delivery charge (₹)<input name="deliveryCharge" type="number" min="0" step="0.01"></label></div><label>Address<textarea name="address" rows="2"></textarea></label><label>About Guru <textarea name="about" rows="4" maxlength="1000"></textarea></label><div class="row"><button>Save</button></div></form></div></section>
 </main></div>
 <script>
 const $=s=>document.querySelector(s);let T=sessionStorage.getItem('gat')||'',PR=[],edit=null;
