@@ -1,4 +1,4 @@
-# GURU AMUTHAM – Herbal Handmade Soap Shop
+# GURU – Herbal Handmade Soap Shop
 
 Node.js + Express + MongoDB. Storefront at `/`, admin dashboard at `/admin.html`.
 
